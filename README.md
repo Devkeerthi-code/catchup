@@ -2,7 +2,8 @@
 
 Turn hundreds of group-chat messages into a short catch-up of what matters: deadlines, decisions, links, files, polls and the questions nobody answered. Works with WhatsApp, Telegram, Slack, Discord, Instagram, Messenger, pasted text and screenshots.
 
-**Live app:** TODO: add the Vercel link after deploying. The `/demo` page there shows a full catch-up of a fictional group without needing an export.
+**Full app:** not hosted yet. [Run it locally](#run-locally) and open `/demo` to see a full catch-up of a fictional group without needing an export.
+
 **Static preview (GitHub Pages):** https://devkeerthi-code.github.io/catchup/ (design preview with fictional data; no backend)
 
 ## Who is this for and what problem does it solve?
@@ -185,7 +186,6 @@ On a slow network, if Prisma can't reach Neon, run the command again: Neon wakes
 1. Push the repo to GitHub, then on [vercel.com](https://vercel.com) choose *Add New → Project* and import it. The framework is detected as Next.js; the build command is `npm run build`, which runs `prisma generate`.
 2. Add these environment variables (Production and Preview): `DATABASE_URL`, `GEMINI_API_KEY`, `SESSION_SECRET`, `HASH_SALT`, `ADMIN_EMAILS` (and optionally `GEMINI_MODEL`, `GEMINI_FALLBACK_MODEL`, `AI_CALLS_PER_IP_PER_HOUR`, `GEMINI_CALLS_PER_MINUTE`, `GEMINI_CALLS_PER_DAY`). Use new random values for `SESSION_SECRET` and `HASH_SALT` in production.
 3. Deploy, then open `/admin` with an email listed in `ADMIN_EMAILS` to see the usage counts.
-4. TODO: paste the live URL at the top of this README.
 
 **Static preview: GitHub Pages (free)**
 `pages-demo/` is a static, no-backend preview of the design with fictional data (home, import and catch-up screens). It's published by `.github/workflows/pages.yml`:
